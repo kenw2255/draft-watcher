@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-11-28T01:46:15.556787+00:00",
+  "fetchedAt": "2026-11-28T20:51:11.671495+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Nov 27, 8:26 PM EST",
+  "updatedAt": "Nov 28, 3:35 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "e5aecf190e9059fb9ad68316d158f1499051b6ce12cd841ccfb4a5799be04d20",
+  "rawHtmlHash": "fb90a8f4315a592bdeba2bba86f9987f0d807abd924b35ab4248e5f1c2b9177e",
   "items": [
     {
-      "name": "Chopped Cheese",
-      "style": "IPA - New England",
-      "abv": "7.5% ABV",
+      "name": "Beef And Broccoli",
+      "style": "IPA - Imperial",
+      "abv": "7.9% ABV",
       "ibu": "",
-      "brewery": "Other Half Brewing Co.",
-      "location": "Brooklyn, NY",
+      "brewery": "RaR Brewing",
+      "location": "Cambridge, MD",
       "serving_options": [
         "4oz Draft $3.50",
         "10oz Draft $5.95",
@@ -400,7 +400,7 @@
     }
   ],
   "lines": [
-    "Chopped Cheese | IPA - New England | 7.5% ABV | Other Half Brewing Co. | Brooklyn, NY",
+    "Beef And Broccoli | IPA - Imperial | 7.9% ABV | RaR Brewing | Cambridge, MD",
     "Bourbon County Brand Stout (2026) | Stout - Imperial | 14.2% ABV | Goose Island Beer Co. | Chicago, IL",
     "Aecht Schlenkerla Eiche – Doppelbock | Rauchbier | 8% ABV | 40 IBU | Schlenkerla (\"Heller-Bräu\" Trum) | Bamberg, Bayern",
     "Nordic Lager - Limited Edition | Lager - Strong | 7.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
@@ -432,6 +432,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "c5c60de7fe41bfb47324ab1fe20515cc75ad7bed59070b54c4c55c786712ae18",
-  "dataHash": "47d65d0b7cca6a652f50dbe9437cb3e22814637cfa10744bbdf06fc1ca946990"
+  "hash": "71f48ea9df8300efdb57c9140731640415de67e63c35966070bb106b62077269",
+  "dataHash": "81d8107385a1764afe03d3d87e3541a655678e68dc755bf5afbd658f40884136"
 }
