@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-11-29T17:51:11.272845+00:00",
+  "fetchedAt": "2026-11-29T21:51:04.295053+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Nov 29, 12:30 PM EST",
+  "updatedAt": "Nov 29, 4:33 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "8310a065938f3cbd887d1acd3cfc7097ce12f20417e80c3eeb1e725133f2e285",
+  "rawHtmlHash": "71c628d4fe0c46c4f4f5760c3a43a8f3accd3a4aff4794d8ae46ce191ef03865",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -58,12 +58,12 @@
       ]
     },
     {
-      "name": "1911 Cranberry Hard Cider",
-      "style": "Cider - Other Fruit",
-      "abv": "6.9% ABV",
+      "name": "Winter Blend",
+      "style": "Cider - Herbed",
+      "abv": "6.5% ABV",
       "ibu": "",
-      "brewery": "Beak & Skiff Apple Orchards",
-      "location": "Lafayette, NY",
+      "brewery": "Downeast Cider House",
+      "location": "Boston, MA",
       "serving_options": [
         "4oz Draft $3.00",
         "10oz Draft $4.95",
@@ -403,7 +403,7 @@
     "Bourbon County Brand Stout (2026) | Stout - Imperial | 14.2% ABV | Goose Island Beer Co. | Chicago, IL",
     "Aecht Schlenkerla Eiche – Doppelbock | Rauchbier | 8% ABV | 40 IBU | Schlenkerla (\"Heller-Bräu\" Trum) | Bamberg, Bayern",
     "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
-    "1911 Cranberry Hard Cider | Cider - Other Fruit | 6.9% ABV | Beak & Skiff Apple Orchards | Lafayette, NY",
+    "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
     "Congress Street | IPA - New England | 7.2% ABV | Trillium Brewing Company | Canton, MA",
     "Tortured Minds | IPA - Imperial | 8.4% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Pumpkin Ale | Pumpkin | 7% ABV | 38 IBU | Whole Hog Brewery | Stevens Point, WI",
@@ -431,6 +431,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "da64bb591c5f10f7180839786f5f7dba0293b5f489d48c886020e60d3b5fab35",
-  "dataHash": "4d9c305fbfbe0031a0d7b0bdb9288aab2145a5bd92b8394cfa3f7f7991b6ea1a"
+  "hash": "d69d3f7abbf4f2275edc617c43f40a6ae23a14212273dfbfc43715ebc9994a0a",
+  "dataHash": "62b234fe0913ca0b20ac12def9bb88d82bf2e374cc0758373e580f00e37c7283"
 }
