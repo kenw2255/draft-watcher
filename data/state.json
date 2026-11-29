@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-11-28T20:51:11.671495+00:00",
+  "fetchedAt": "2026-11-29T17:51:11.272845+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Nov 28, 3:35 PM EST",
+  "updatedAt": "Nov 29, 12:30 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "fb90a8f4315a592bdeba2bba86f9987f0d807abd924b35ab4248e5f1c2b9177e",
+  "rawHtmlHash": "8310a065938f3cbd887d1acd3cfc7097ce12f20417e80c3eeb1e725133f2e285",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -46,16 +46,15 @@
       ]
     },
     {
-      "name": "Nordic Lager - Limited Edition",
-      "style": "Lager - Strong",
-      "abv": "7.2% ABV",
+      "name": "Chouffe Framboise",
+      "style": "Fruit Beer",
+      "abv": "7% ABV",
       "ibu": "",
-      "brewery": "Ever Grain Brewing Co.",
-      "location": "Camp Hill, PA",
+      "brewery": "Brasserie d'Achouffe",
+      "location": "Houffalize, Région Wallonne",
       "serving_options": [
-        "4oz Draft $3.00",
-        "10oz Draft $4.95",
-        "16oz Draft $5.95"
+        "4oz Draft $3.50",
+        "10oz Draft $6.95"
       ]
     },
     {
@@ -403,7 +402,7 @@
     "Beef And Broccoli | IPA - Imperial | 7.9% ABV | RaR Brewing | Cambridge, MD",
     "Bourbon County Brand Stout (2026) | Stout - Imperial | 14.2% ABV | Goose Island Beer Co. | Chicago, IL",
     "Aecht Schlenkerla Eiche – Doppelbock | Rauchbier | 8% ABV | 40 IBU | Schlenkerla (\"Heller-Bräu\" Trum) | Bamberg, Bayern",
-    "Nordic Lager - Limited Edition | Lager - Strong | 7.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
+    "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "1911 Cranberry Hard Cider | Cider - Other Fruit | 6.9% ABV | Beak & Skiff Apple Orchards | Lafayette, NY",
     "Congress Street | IPA - New England | 7.2% ABV | Trillium Brewing Company | Canton, MA",
     "Tortured Minds | IPA - Imperial | 8.4% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
@@ -432,6 +431,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "71f48ea9df8300efdb57c9140731640415de67e63c35966070bb106b62077269",
-  "dataHash": "81d8107385a1764afe03d3d87e3541a655678e68dc755bf5afbd658f40884136"
+  "hash": "da64bb591c5f10f7180839786f5f7dba0293b5f489d48c886020e60d3b5fab35",
+  "dataHash": "4d9c305fbfbe0031a0d7b0bdb9288aab2145a5bd92b8394cfa3f7f7991b6ea1a"
 }
