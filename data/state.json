@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-11-29T21:51:04.295053+00:00",
+  "fetchedAt": "2026-12-03T21:31:27.555877+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Nov 29, 4:33 PM EST",
+  "updatedAt": "Dec 3, 4:11 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "71c628d4fe0c46c4f4f5760c3a43a8f3accd3a4aff4794d8ae46ce191ef03865",
+  "rawHtmlHash": "6104506cd907309f9109d280f19db8c82859c299764951c7b6f26a0687f51ee5",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -84,17 +84,13 @@
       ]
     },
     {
-      "name": "Tortured Minds",
+      "name": "Double Manilita",
       "style": "IPA - Imperial",
-      "abv": "8.4% ABV",
+      "abv": "8% ABV",
       "ibu": "",
-      "brewery": "Ever Grain Brewing Co.",
-      "location": "Camp Hill, PA",
-      "serving_options": [
-        "4oz Draft $3.00",
-        "10oz Draft $4.95",
-        "16oz Draft $6.95"
-      ]
+      "brewery": "Hill Farmstead Brewery",
+      "location": "Greensboro, VT",
+      "serving_options": []
     },
     {
       "name": "Pumpkin Ale",
@@ -405,7 +401,7 @@
     "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
     "Congress Street | IPA - New England | 7.2% ABV | Trillium Brewing Company | Canton, MA",
-    "Tortured Minds | IPA - Imperial | 8.4% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
+    "Double Manilita | IPA - Imperial | 8% ABV | Hill Farmstead Brewery | Greensboro, VT",
     "Pumpkin Ale | Pumpkin | 7% ABV | 38 IBU | Whole Hog Brewery | Stevens Point, WI",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
     "Brewer's Cut | IPA - Imperial | 8% ABV | New Trail Brewing Co. | Williamsport, PA",
@@ -431,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "d69d3f7abbf4f2275edc617c43f40a6ae23a14212273dfbfc43715ebc9994a0a",
-  "dataHash": "62b234fe0913ca0b20ac12def9bb88d82bf2e374cc0758373e580f00e37c7283"
+  "hash": "8963d9f665949def3a190307de469106f903cf8dbdd240c491d90da9348ba818",
+  "dataHash": "b1ae3c0b620d7bf264a6fbd522fcf13b288e05f703475d1540d1f6236ee0f120"
 }
