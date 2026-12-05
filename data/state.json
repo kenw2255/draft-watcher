@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-03T21:31:27.555877+00:00",
+  "fetchedAt": "2026-12-05T15:51:18.582950+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 3, 4:11 PM EST",
+  "updatedAt": "Dec 5, 10:34 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "6104506cd907309f9109d280f19db8c82859c299764951c7b6f26a0687f51ee5",
+  "rawHtmlHash": "fc7321793b9bd7ae93c365e49a8c5652bc7e32c46a0e829f3f3e7c3c365e371a",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -171,16 +171,16 @@
       ]
     },
     {
-      "name": "Kellerweis",
-      "style": "Wheat Beer - Hefeweizen",
-      "abv": "4.8% ABV",
-      "ibu": "17 IBU",
-      "brewery": "Sierra Nevada Brewing Co.",
-      "location": "Chico, CA",
+      "name": "Alpha Kong",
+      "style": "Belgian Strong Golden Ale",
+      "abv": "13% ABV",
+      "ibu": "",
+      "brewery": "3 Floyds Brewing",
+      "location": "Munster, IN",
       "serving_options": [
-        "4oz Draft $2.50",
-        "10oz Draft $3.75",
-        "16oz Draft $4.95"
+        "4oz Draft $4.00",
+        "10oz Draft $6.95",
+        "16oz Draft $8.95"
       ]
     },
     {
@@ -408,7 +408,7 @@
     "Hopsmack! | IPA - Imperial | 7.8% ABV | 100 IBU | Toppling Goliath Brewing Co. | Decorah, IA",
     "Tiny Umbrellas | Sour - Fruited | 7% ABV | Xül Beer Company | Knoxville, TN",
     "Fletch | IPA - New Zealand | 7.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
-    "Kellerweis | Wheat Beer - Hefeweizen | 4.8% ABV | 17 IBU | Sierra Nevada Brewing Co. | Chico, CA",
+    "Alpha Kong | Belgian Strong Golden Ale | 13% ABV | 3 Floyds Brewing | Munster, IN",
     "Bourbon County Brand Apple Crisp Stout (2026) | Stout - Imperial | 13.9% ABV | Goose Island Beer Co. | Chicago, IL",
     "Bourbon County Brand Tiramisu Cask Finish Stout (2026) | Stout - Imperial | 15.1% ABV | Goose Island Beer Co. | Chicago, IL",
     "Blanche de Bruxelles | Wheat Beer - Witbier | 4.5% ABV | 18 IBU | Brasserie Lefebvre | Rebecq, Région Wallonne",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "8963d9f665949def3a190307de469106f903cf8dbdd240c491d90da9348ba818",
-  "dataHash": "b1ae3c0b620d7bf264a6fbd522fcf13b288e05f703475d1540d1f6236ee0f120"
+  "hash": "ec934fa0ae32165563fc320143ad7858f573beaed1a31698667b5149d0965408",
+  "dataHash": "b890230b9cddfc6ed9ca4288cbd3f80908dd68afe5d8025b7246b9346b12e2cb"
 }
