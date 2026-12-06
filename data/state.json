@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-06T01:26:09.954888+00:00",
+  "fetchedAt": "2026-12-06T16:26:05.679763+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 5, 8:09 PM EST",
+  "updatedAt": "Dec 6, 11:09 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "2c9195415898cd332bb32e7f16d9f152f36756f064a2cfd00c3d29edda0c100d",
+  "rawHtmlHash": "b011a1aec4e9c873267024a91310a910fdb3c56975ed36975e015aecb4efd8cc",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -184,16 +184,16 @@
       ]
     },
     {
-      "name": "Bourbon County Brand Apple Crisp Stout (2026)",
+      "name": "Night Watch (2026)",
       "style": "Stout - Imperial",
-      "abv": "13.9% ABV",
+      "abv": "11.2% ABV",
       "ibu": "",
-      "brewery": "Goose Island Beer Co.",
-      "location": "Chicago, IL",
+      "brewery": "Hopping Eagle Brewing Company",
+      "location": "Hawley, PA",
       "serving_options": [
-        "4oz Draft $6.00",
-        "10oz Draft $12.95",
-        "16oz Draft $16.95"
+        "4oz Draft $4.00",
+        "10oz Draft $6.95",
+        "16oz Draft $8.95"
       ]
     },
     {
@@ -409,7 +409,7 @@
     "Caramel Apple Fandango | Sour - Fruited | 6.2% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
     "Fletch | IPA - New Zealand | 7.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Alpha Kong | Belgian Strong Golden Ale | 13% ABV | 3 Floyds Brewing | Munster, IN",
-    "Bourbon County Brand Apple Crisp Stout (2026) | Stout - Imperial | 13.9% ABV | Goose Island Beer Co. | Chicago, IL",
+    "Night Watch (2026) | Stout - Imperial | 11.2% ABV | Hopping Eagle Brewing Company | Hawley, PA",
     "Bourbon County Brand Tiramisu Cask Finish Stout (2026) | Stout - Imperial | 15.1% ABV | Goose Island Beer Co. | Chicago, IL",
     "Blanche de Bruxelles | Wheat Beer - Witbier | 4.5% ABV | 18 IBU | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Blanche de Bruxelles Rosée | Wheat Beer - Fruited | 4.5% ABV | Brasserie Lefebvre | Rebecq, Région Wallonne",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "20282c61275944ae266255af262280055283e6fef87306d758937d2f8bc20ca6",
-  "dataHash": "58a0d4f71c063a510a21a67327ee51f870eb3b23270a659ec52375ce3049093a"
+  "hash": "a3c6d901dc48b9a56e00b6920b525f7f7e1ff1b3e8520d83d5c7e3a5e9124f7d",
+  "dataHash": "aa89a6c21632018b99376640125fe6f2cdb7d2a0377e784acd98ad5d2132154b"
 }
