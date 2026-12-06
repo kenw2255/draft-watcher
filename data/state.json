@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-05T15:51:18.582950+00:00",
+  "fetchedAt": "2026-12-06T01:26:09.954888+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 5, 10:34 AM EST",
+  "updatedAt": "Dec 5, 8:09 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "fc7321793b9bd7ae93c365e49a8c5652bc7e32c46a0e829f3f3e7c3c365e371a",
+  "rawHtmlHash": "2c9195415898cd332bb32e7f16d9f152f36756f064a2cfd00c3d29edda0c100d",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -71,10 +71,10 @@
       ]
     },
     {
-      "name": "Congress Street",
-      "style": "IPA - New England",
-      "abv": "7.2% ABV",
-      "ibu": "",
+      "name": "Vicinity",
+      "style": "IPA - Imperial",
+      "abv": "8% ABV",
+      "ibu": "65 IBU",
       "brewery": "Trillium Brewing Company",
       "location": "Canton, MA",
       "serving_options": [
@@ -145,16 +145,16 @@
       ]
     },
     {
-      "name": "Tiny Umbrellas",
+      "name": "Caramel Apple Fandango",
       "style": "Sour - Fruited",
-      "abv": "7% ABV",
+      "abv": "6.2% ABV",
       "ibu": "",
-      "brewery": "Xül Beer Company",
-      "location": "Knoxville, TN",
+      "brewery": "Toppling Goliath Brewing Co.",
+      "location": "Decorah, IA",
       "serving_options": [
-        "4oz Draft $4.00",
-        "10oz Draft $6.95",
-        "16oz Draft $8.95"
+        "4oz Draft $5.50",
+        "10oz Draft $10.95",
+        "16oz Draft $12.95"
       ]
     },
     {
@@ -400,13 +400,13 @@
     "Aecht Schlenkerla Eiche – Doppelbock | Rauchbier | 8% ABV | 40 IBU | Schlenkerla (\"Heller-Bräu\" Trum) | Bamberg, Bayern",
     "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
-    "Congress Street | IPA - New England | 7.2% ABV | Trillium Brewing Company | Canton, MA",
+    "Vicinity | IPA - Imperial | 8% ABV | 65 IBU | Trillium Brewing Company | Canton, MA",
     "Double Manilita | IPA - Imperial | 8% ABV | Hill Farmstead Brewery | Greensboro, VT",
     "Pumpkin Ale | Pumpkin | 7% ABV | 38 IBU | Whole Hog Brewery | Stevens Point, WI",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
     "Brewer's Cut | IPA - Imperial | 8% ABV | New Trail Brewing Co. | Williamsport, PA",
     "Hopsmack! | IPA - Imperial | 7.8% ABV | 100 IBU | Toppling Goliath Brewing Co. | Decorah, IA",
-    "Tiny Umbrellas | Sour - Fruited | 7% ABV | Xül Beer Company | Knoxville, TN",
+    "Caramel Apple Fandango | Sour - Fruited | 6.2% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
     "Fletch | IPA - New Zealand | 7.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Alpha Kong | Belgian Strong Golden Ale | 13% ABV | 3 Floyds Brewing | Munster, IN",
     "Bourbon County Brand Apple Crisp Stout (2026) | Stout - Imperial | 13.9% ABV | Goose Island Beer Co. | Chicago, IL",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "ec934fa0ae32165563fc320143ad7858f573beaed1a31698667b5149d0965408",
-  "dataHash": "b890230b9cddfc6ed9ca4288cbd3f80908dd68afe5d8025b7246b9346b12e2cb"
+  "hash": "20282c61275944ae266255af262280055283e6fef87306d758937d2f8bc20ca6",
+  "dataHash": "58a0d4f71c063a510a21a67327ee51f870eb3b23270a659ec52375ce3049093a"
 }
