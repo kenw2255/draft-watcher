@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-06T16:26:05.679763+00:00",
+  "fetchedAt": "2026-12-09T16:00:36.964187+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 6, 11:09 AM EST",
+  "updatedAt": "Dec 9, 10:59 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "b011a1aec4e9c873267024a91310a910fdb3c56975ed36975e015aecb4efd8cc",
+  "rawHtmlHash": "3d2fa51d1ed41513f506107f8e30c441d17b2e3fe90e96caa6663da2390f0eb9",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -158,12 +158,12 @@
       ]
     },
     {
-      "name": "Fletch",
-      "style": "IPA - New Zealand",
-      "abv": "7.2% ABV",
-      "ibu": "",
-      "brewery": "Ever Grain Brewing Co.",
-      "location": "Camp Hill, PA",
+      "name": "Northern Hemisphere Harvest (2026)",
+      "style": "IPA - American",
+      "abv": "6.7% ABV",
+      "ibu": "67 IBU",
+      "brewery": "Sierra Nevada Brewing Co.",
+      "location": "Chico, CA",
       "serving_options": [
         "4oz Draft $3.00",
         "10oz Draft $4.95",
@@ -407,7 +407,7 @@
     "Brewer's Cut | IPA - Imperial | 8% ABV | New Trail Brewing Co. | Williamsport, PA",
     "Hopsmack! | IPA - Imperial | 7.8% ABV | 100 IBU | Toppling Goliath Brewing Co. | Decorah, IA",
     "Caramel Apple Fandango | Sour - Fruited | 6.2% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
-    "Fletch | IPA - New Zealand | 7.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
+    "Northern Hemisphere Harvest (2026) | IPA - American | 6.7% ABV | 67 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Alpha Kong | Belgian Strong Golden Ale | 13% ABV | 3 Floyds Brewing | Munster, IN",
     "Night Watch (2026) | Stout - Imperial | 11.2% ABV | Hopping Eagle Brewing Company | Hawley, PA",
     "Bourbon County Brand Tiramisu Cask Finish Stout (2026) | Stout - Imperial | 15.1% ABV | Goose Island Beer Co. | Chicago, IL",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "a3c6d901dc48b9a56e00b6920b525f7f7e1ff1b3e8520d83d5c7e3a5e9124f7d",
-  "dataHash": "aa89a6c21632018b99376640125fe6f2cdb7d2a0377e784acd98ad5d2132154b"
+  "hash": "3e013920aca302c1a42254ac2b25ac7ca177ed7b722c839713f96c6e99858a67",
+  "dataHash": "a3ad85e2f43efc3b7148bbf351705247c9e689b4a736f8a9ce6f485a9798498d"
 }
