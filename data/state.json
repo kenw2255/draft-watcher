@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-09T16:00:36.964187+00:00",
+  "fetchedAt": "2026-12-09T23:00:38.162437+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 9, 10:59 AM EST",
+  "updatedAt": "Dec 9, 5:57 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "3d2fa51d1ed41513f506107f8e30c441d17b2e3fe90e96caa6663da2390f0eb9",
+  "rawHtmlHash": "03657e69fa52451dfdceaf162b148e441b91ca4192ae355e581e7c1720cfc85d",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -20,16 +20,16 @@
       ]
     },
     {
-      "name": "Bourbon County Brand Stout (2026)",
-      "style": "Stout - Imperial",
-      "abv": "14.2% ABV",
+      "name": "Santa's Private Reserve",
+      "style": "Stout - American",
+      "abv": "5.7% ABV",
       "ibu": "",
-      "brewery": "Goose Island Beer Co.",
-      "location": "Chicago, IL",
+      "brewery": "Rogue Ales",
+      "location": "Newport, OR",
       "serving_options": [
-        "4oz Draft $6.00",
-        "10oz Draft $12.95",
-        "16oz Draft $16.95"
+        "4oz Draft $2.50",
+        "10oz Draft $3.75",
+        "16oz Draft $4.95"
       ]
     },
     {
@@ -396,7 +396,7 @@
   ],
   "lines": [
     "Beef And Broccoli | IPA - Imperial | 7.9% ABV | RaR Brewing | Cambridge, MD",
-    "Bourbon County Brand Stout (2026) | Stout - Imperial | 14.2% ABV | Goose Island Beer Co. | Chicago, IL",
+    "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
     "Aecht Schlenkerla Eiche – Doppelbock | Rauchbier | 8% ABV | 40 IBU | Schlenkerla (\"Heller-Bräu\" Trum) | Bamberg, Bayern",
     "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "3e013920aca302c1a42254ac2b25ac7ca177ed7b722c839713f96c6e99858a67",
-  "dataHash": "a3ad85e2f43efc3b7148bbf351705247c9e689b4a736f8a9ce6f485a9798498d"
+  "hash": "c10020fdecbe08790fd1f14d80133f4f093b54f428175664d6e045afca85288d",
+  "dataHash": "efbfd45703e846ee5b09a20afdebfe2fd1183f2d456a8b236e03839fdacae30b"
 }
