@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-10T00:41:09.243140+00:00",
+  "fetchedAt": "2026-12-10T21:36:36.795723+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 9, 7:23 PM EST",
+  "updatedAt": "Dec 10, 4:15 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "d62adf9eb6ca669c8e34d89e462591b423015c09a7a4fa5972bd69638d4fd2f8",
+  "rawHtmlHash": "bf4c87bdb6f205f680215399715bb6d183cb50f69617b9fb37e897ba49f32971",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -33,16 +33,16 @@
       ]
     },
     {
-      "name": "Aecht Schlenkerla Eiche – Doppelbock",
-      "style": "Rauchbier",
-      "abv": "8% ABV",
-      "ibu": "40 IBU",
-      "brewery": "Schlenkerla (\"Heller-Bräu\" Trum)",
-      "location": "Bamberg, Bayern",
+      "name": "Warmer Winter",
+      "style": "Winter Warmer",
+      "abv": "9.3% ABV",
+      "ibu": "",
+      "brewery": "Rotunda Brewing Company",
+      "location": "Annville, PA",
       "serving_options": [
-        "4oz Draft $3.50",
-        "10oz Draft $5.95",
-        "16oz Draft $7.95"
+        "4oz Draft $3.00",
+        "10oz Draft $4.95",
+        "16oz Draft $5.95"
       ]
     },
     {
@@ -401,7 +401,7 @@
   "lines": [
     "Beef And Broccoli | IPA - Imperial | 7.9% ABV | RaR Brewing | Cambridge, MD",
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
-    "Aecht Schlenkerla Eiche – Doppelbock | Rauchbier | 8% ABV | 40 IBU | Schlenkerla (\"Heller-Bräu\" Trum) | Bamberg, Bayern",
+    "Warmer Winter | Winter Warmer | 9.3% ABV | Rotunda Brewing Company | Annville, PA",
     "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
     "Vicinity | IPA - Imperial | 8% ABV | 65 IBU | Trillium Brewing Company | Canton, MA",
@@ -431,6 +431,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "c0b62a15d1c5969048f970e76be1108a50a915e8eb14dae18c8f7fda70327fe6",
-  "dataHash": "4f27a59432188c093b41b62902da0e404b6ce32c9cc62242679892881a92e156"
+  "hash": "a912a72f27dd3ce0c287ca8a8f026f51c1fb48b3b4094cf961c425e4f6d4ed2d",
+  "dataHash": "ec112c25e447dfa248187e37983237ee7b86ae6802f6ef90269b495edff85698"
 }
