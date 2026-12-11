@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-11T15:00:55.761523+00:00",
+  "fetchedAt": "2026-12-11T15:31:17.984564+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 10, 4:15 PM EST",
+  "updatedAt": "Dec 11, 10:11 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "5f16aa07b515301d8452a0778309674b5a801eb4ce34cf15d5fabf8bcab7db3e",
+  "rawHtmlHash": "1979a7ca4db07a57eb7eab07a6a252763f22a4993e3f5ff89eca240ff61791a0",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -188,16 +188,16 @@
       ]
     },
     {
-      "name": "Night Watch (2026)",
+      "name": "Gingerbread Stout",
       "style": "Stout - Imperial",
-      "abv": "11.2% ABV",
-      "ibu": "",
-      "brewery": "Hopping Eagle Brewing Company",
-      "location": "Hawley, PA",
+      "abv": "9.2% ABV",
+      "ibu": "55 IBU",
+      "brewery": "Hardywood Park Craft Brewery",
+      "location": "Richmond, VA",
       "serving_options": [
-        "4oz Draft $4.00",
-        "10oz Draft $6.95",
-        "16oz Draft $8.95"
+        "4oz Draft $3.50",
+        "10oz Draft $5.95",
+        "16oz Draft $7.95"
       ]
     },
     {
@@ -413,7 +413,7 @@
     "Caramel Apple Fandango | Sour - Fruited | 6.2% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
     "Northern Hemisphere Harvest (2026) | IPA - American | 6.7% ABV | 67 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Alpha Kong | Belgian Strong Golden Ale | 13% ABV | 3 Floyds Brewing | Munster, IN",
-    "Night Watch (2026) | Stout - Imperial | 11.2% ABV | Hopping Eagle Brewing Company | Hawley, PA",
+    "Gingerbread Stout | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
     "Bourbon County Brand Tiramisu Cask Finish Stout (2026) | Stout - Imperial | 15.1% ABV | Goose Island Beer Co. | Chicago, IL",
     "Blanche de Bruxelles | Wheat Beer - Witbier | 4.5% ABV | 18 IBU | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Blanche de Bruxelles Rosée | Wheat Beer - Fruited | 4.5% ABV | Brasserie Lefebvre | Rebecq, Région Wallonne",
@@ -431,6 +431,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "a912a72f27dd3ce0c287ca8a8f026f51c1fb48b3b4094cf961c425e4f6d4ed2d",
-  "dataHash": "0c8b7a55c8fa95d6f8f879421c5689733e226464129ba67a609afed9d08e8dbb"
+  "hash": "a389a65929088aab12bcaf1b25f75f50e31d0862546d73e8a31f19caa24295b7",
+  "dataHash": "fc769fb82b8cd8fb94abb594c737732c819c6c87b02dd8e9ac0429721dc5cc37"
 }
