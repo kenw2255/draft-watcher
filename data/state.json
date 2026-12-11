@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-10T21:36:36.795723+00:00",
+  "fetchedAt": "2026-12-11T15:00:55.761523+00:00",
   "title": "Beers on Draft",
   "updatedAt": "Dec 10, 4:15 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "bf4c87bdb6f205f680215399715bb6d183cb50f69617b9fb37e897ba49f32971",
+  "rawHtmlHash": "5f16aa07b515301d8452a0778309674b5a801eb4ce34cf15d5fabf8bcab7db3e",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -432,5 +432,5 @@
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
   "hash": "a912a72f27dd3ce0c287ca8a8f026f51c1fb48b3b4094cf961c425e4f6d4ed2d",
-  "dataHash": "ec112c25e447dfa248187e37983237ee7b86ae6802f6ef90269b495edff85698"
+  "dataHash": "0c8b7a55c8fa95d6f8f879421c5689733e226464129ba67a609afed9d08e8dbb"
 }
