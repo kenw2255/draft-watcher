@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-11T16:00:55.656958+00:00",
+  "fetchedAt": "2026-12-12T16:01:05.661621+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 11, 10:46 AM EST",
+  "updatedAt": "Dec 12, 10:58 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "faa83f0c5227b6dba7d75989399d8f01095cae2fa51abac52d761f7206d00c83",
+  "rawHtmlHash": "41a652923e7c50b30e8ede039e839b4e68d7d66adc7d2841ab3b38cae91734af",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -362,9 +362,9 @@
       ]
     },
     {
-      "name": "Prior 8",
-      "style": "Belgian Dubbel",
-      "abv": "8% ABV",
+      "name": "Christmas Ale",
+      "style": "Winter Ale",
+      "abv": "10% ABV",
       "ibu": "20 IBU",
       "brewery": "Brouwerij St.Bernardus",
       "location": "Poperinge, Vlaams Gewest",
@@ -427,10 +427,10 @@
     "Rothaus Pils / Tannen Zäpfle | Pilsner - German | 5.1% ABV | 32 IBU | Badische Staatsbrauerei Rothaus | Grafenhausen, Baden-Württemberg",
     "Reissdorf Kölsch | Kölsch | 4.8% ABV | 21 IBU | Privat-Brauerei Heinrich Reissdorf | Cologne, Nordrhein-Westfalen",
     "Abt 12 Nitro | Belgian Quadrupel | 10% ABV | Brouwerij St.Bernardus | Poperinge, Vlaams Gewest",
-    "Prior 8 | Belgian Dubbel | 8% ABV | 20 IBU | Brouwerij St.Bernardus | Poperinge, Vlaams Gewest",
+    "Christmas Ale | Winter Ale | 10% ABV | 20 IBU | Brouwerij St.Bernardus | Poperinge, Vlaams Gewest",
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "262538642e7a494a9d36dea149d7411e3d0deba6a75cf61bf35fea6b1d890192",
-  "dataHash": "ad5ebb74e8193de162cde88e736a616b8dd1f53fa8863c87c1e489e862dac902"
+  "hash": "45b95ffc6d4f95b6f659b7f7f742d797f3c1c05ce276f67554510ca0722b04a8",
+  "dataHash": "6580cbbd24429765b0bac32827e2c0f8e27733c9050ce1dd03ff01f335d39884"
 }
