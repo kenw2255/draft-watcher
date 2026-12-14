@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-12T16:01:05.661621+00:00",
+  "fetchedAt": "2026-12-14T16:31:23.710252+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 12, 10:58 AM EST",
+  "updatedAt": "Dec 14, 11:30 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "41a652923e7c50b30e8ede039e839b4e68d7d66adc7d2841ab3b38cae91734af",
+  "rawHtmlHash": "593773bed61780827562dc4a9a6c4aabbb707ea461a086cfdaaa67148252fdcc",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -97,16 +97,16 @@
       ]
     },
     {
-      "name": "Pumpkin Ale",
-      "style": "Pumpkin",
-      "abv": "7% ABV",
-      "ibu": "38 IBU",
-      "brewery": "Whole Hog Brewery",
-      "location": "Stevens Point, WI",
+      "name": "Doggie Claws (2018)",
+      "style": "Barleywine - American",
+      "abv": "11.5% ABV",
+      "ibu": "",
+      "brewery": "Hair of the Dog Brewing Company",
+      "location": "Portland, OR",
       "serving_options": [
-        "4oz Draft $2.50",
-        "10oz Draft $3.75",
-        "16oz Draft $5.95"
+        "4oz Draft $5.50",
+        "10oz Draft $12.95",
+        "16oz Draft $14.95"
       ]
     },
     {
@@ -162,16 +162,16 @@
       ]
     },
     {
-      "name": "Northern Hemisphere Harvest (2026)",
+      "name": "Celebration (2026)",
       "style": "IPA - American",
-      "abv": "6.7% ABV",
-      "ibu": "67 IBU",
+      "abv": "6.8% ABV",
+      "ibu": "65 IBU",
       "brewery": "Sierra Nevada Brewing Co.",
       "location": "Chico, CA",
       "serving_options": [
-        "4oz Draft $3.00",
-        "10oz Draft $4.95",
-        "16oz Draft $5.95"
+        "4oz Draft $2.50",
+        "10oz Draft $3.75",
+        "16oz Draft $4.95"
       ]
     },
     {
@@ -406,12 +406,12 @@
     "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
     "Vicinity | IPA - Imperial | 8% ABV | 65 IBU | Trillium Brewing Company | Canton, MA",
     "Abner | IPA - Imperial | 8.2% ABV | Hill Farmstead Brewery | Greensboro, VT",
-    "Pumpkin Ale | Pumpkin | 7% ABV | 38 IBU | Whole Hog Brewery | Stevens Point, WI",
+    "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
     "Brewer's Cut | IPA - Imperial | 8% ABV | New Trail Brewing Co. | Williamsport, PA",
     "Hopsmack! | IPA - Imperial | 7.8% ABV | 100 IBU | Toppling Goliath Brewing Co. | Decorah, IA",
     "Caramel Apple Fandango | Sour - Fruited | 6.2% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
-    "Northern Hemisphere Harvest (2026) | IPA - American | 6.7% ABV | 67 IBU | Sierra Nevada Brewing Co. | Chico, CA",
+    "Celebration (2026) | IPA - American | 6.8% ABV | 65 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Alpha Kong | Belgian Strong Golden Ale | 13% ABV | 3 Floyds Brewing | Munster, IN",
     "Gingerbread Stout | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
     "Bourbon County Brand Tiramisu Cask Finish Stout (2026) | Stout - Imperial | 15.1% ABV | Goose Island Beer Co. | Chicago, IL",
@@ -431,6 +431,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "45b95ffc6d4f95b6f659b7f7f742d797f3c1c05ce276f67554510ca0722b04a8",
-  "dataHash": "6580cbbd24429765b0bac32827e2c0f8e27733c9050ce1dd03ff01f335d39884"
+  "hash": "3d0041d26c97cce41b2b53b29b86cbd49a61972e26ca8afd4b9aa84c3061e7a1",
+  "dataHash": "ddbd832d40c75679599e20e38feb7d1a5e39c3a8cc317da5ac2ae3e32c5246c1"
 }
