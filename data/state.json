@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-14T16:31:23.710252+00:00",
+  "fetchedAt": "2026-12-16T15:46:16.279316+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 14, 11:30 AM EST",
+  "updatedAt": "Dec 16, 10:29 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "593773bed61780827562dc4a9a6c4aabbb707ea461a086cfdaaa67148252fdcc",
+  "rawHtmlHash": "a705921f812669ceb37767f256ce8730ee244d2486fc7c50ca53e05a80e98141",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -46,35 +46,36 @@
       ]
     },
     {
-      "name": "Chouffe Framboise",
-      "style": "Fruit Beer",
-      "abv": "7% ABV",
+      "name": "Straffe Hendrick Brugs Christmas Dubbel",
+      "style": "Belgian Dubbel",
+      "abv": "7.5% ABV",
       "ibu": "",
-      "brewery": "Brasserie d'Achouffe",
-      "location": "Houffalize, Région Wallonne",
+      "brewery": "Brouwerij De Halve Maan",
+      "location": "Brugge, Vlaams Gewest",
       "serving_options": [
-        "4oz Draft $3.50",
-        "10oz Draft $6.95"
+        "4oz Draft $4.00",
+        "10oz Draft $7.95",
+        "16oz Draft $9.95"
       ]
     },
     {
-      "name": "Winter Blend",
-      "style": "Cider - Herbed",
-      "abv": "6.5% ABV",
-      "ibu": "",
-      "brewery": "Downeast Cider House",
-      "location": "Boston, MA",
+      "name": "Christmas Morning",
+      "style": "Stout - Imperial",
+      "abv": "9.2% ABV",
+      "ibu": "55 IBU",
+      "brewery": "Hardywood Park Craft Brewery",
+      "location": "Richmond, VA",
       "serving_options": [
-        "4oz Draft $3.00",
-        "10oz Draft $4.95",
-        "16oz Draft $5.95"
+        "4oz Draft $4.00",
+        "10oz Draft $6.95",
+        "16oz Draft $8.95"
       ]
     },
     {
-      "name": "Vicinity",
-      "style": "IPA - Imperial",
-      "abv": "8% ABV",
-      "ibu": "65 IBU",
+      "name": "Winter Lager",
+      "style": "Lager - Winter",
+      "abv": "5.2% ABV",
+      "ibu": "",
       "brewery": "Trillium Brewing Company",
       "location": "Canton, MA",
       "serving_options": [
@@ -136,29 +137,29 @@
       ]
     },
     {
-      "name": "Hopsmack!",
-      "style": "IPA - Imperial",
-      "abv": "7.8% ABV",
-      "ibu": "100 IBU",
-      "brewery": "Toppling Goliath Brewing Co.",
-      "location": "Decorah, IA",
+      "name": "Hail Santa",
+      "style": "IPA - Rye",
+      "abv": "6.4% ABV",
+      "ibu": "",
+      "brewery": "Tired Hands Brewing Company",
+      "location": "Ardmore, PA",
       "serving_options": [
-        "4oz Draft $3.50",
-        "10oz Draft $5.95",
-        "16oz Draft $7.95"
+        "4oz Draft $3.00",
+        "10oz Draft $4.95",
+        "16oz Draft $5.95"
       ]
     },
     {
-      "name": "Caramel Apple Fandango",
-      "style": "Sour - Fruited",
-      "abv": "6.2% ABV",
+      "name": "12 Days of Christmas Ale",
+      "style": "Belgian Dubbel",
+      "abv": "7.1% ABV",
       "ibu": "",
-      "brewery": "Toppling Goliath Brewing Co.",
-      "location": "Decorah, IA",
+      "brewery": "The Bruery",
+      "location": "Placentia, CA",
       "serving_options": [
-        "4oz Draft $5.50",
-        "10oz Draft $10.95",
-        "16oz Draft $12.95"
+        "4oz Draft $4.00",
+        "10oz Draft $7.95",
+        "16oz Draft $9.95"
       ]
     },
     {
@@ -175,30 +176,26 @@
       ]
     },
     {
-      "name": "Alpha Kong",
-      "style": "Belgian Strong Golden Ale",
-      "abv": "13% ABV",
-      "ibu": "",
-      "brewery": "3 Floyds Brewing",
-      "location": "Munster, IN",
+      "name": "Samichlaus Classic (2016)",
+      "style": "Malt Liquor",
+      "abv": "14% ABV",
+      "ibu": "20 IBU",
+      "brewery": "Schloss Eggenberg",
+      "location": "Eggenberg, Oberösterreich",
       "serving_options": [
-        "4oz Draft $4.00",
-        "10oz Draft $6.95",
-        "16oz Draft $8.95"
+        "4oz Draft $5.50",
+        "10oz Draft $12.95",
+        "16oz Draft $14.95"
       ]
     },
     {
-      "name": "Gingerbread Stout",
+      "name": "Chocolate Peppermint Stout (2026)",
       "style": "Stout - Imperial",
       "abv": "9.2% ABV",
       "ibu": "55 IBU",
       "brewery": "Hardywood Park Craft Brewery",
       "location": "Richmond, VA",
-      "serving_options": [
-        "4oz Draft $3.50",
-        "10oz Draft $5.95",
-        "16oz Draft $7.95"
-      ]
+      "serving_options": []
     },
     {
       "name": "Bourbon County Brand Tiramisu Cask Finish Stout (2026)",
@@ -402,18 +399,18 @@
     "Beef And Broccoli | IPA - Imperial | 7.9% ABV | RaR Brewing | Cambridge, MD",
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
     "Warmer Winter | Winter Warmer | 9.3% ABV | Rotunda Brewing Company | Annville, PA",
-    "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
-    "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
-    "Vicinity | IPA - Imperial | 8% ABV | 65 IBU | Trillium Brewing Company | Canton, MA",
+    "Straffe Hendrick Brugs Christmas Dubbel | Belgian Dubbel | 7.5% ABV | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
+    "Christmas Morning | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
+    "Winter Lager | Lager - Winter | 5.2% ABV | Trillium Brewing Company | Canton, MA",
     "Abner | IPA - Imperial | 8.2% ABV | Hill Farmstead Brewery | Greensboro, VT",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
     "Brewer's Cut | IPA - Imperial | 8% ABV | New Trail Brewing Co. | Williamsport, PA",
-    "Hopsmack! | IPA - Imperial | 7.8% ABV | 100 IBU | Toppling Goliath Brewing Co. | Decorah, IA",
-    "Caramel Apple Fandango | Sour - Fruited | 6.2% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
+    "Hail Santa | IPA - Rye | 6.4% ABV | Tired Hands Brewing Company | Ardmore, PA",
+    "12 Days of Christmas Ale | Belgian Dubbel | 7.1% ABV | The Bruery | Placentia, CA",
     "Celebration (2026) | IPA - American | 6.8% ABV | 65 IBU | Sierra Nevada Brewing Co. | Chico, CA",
-    "Alpha Kong | Belgian Strong Golden Ale | 13% ABV | 3 Floyds Brewing | Munster, IN",
-    "Gingerbread Stout | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
+    "Samichlaus Classic (2016) | Malt Liquor | 14% ABV | 20 IBU | Schloss Eggenberg | Eggenberg, Oberösterreich",
+    "Chocolate Peppermint Stout (2026) | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
     "Bourbon County Brand Tiramisu Cask Finish Stout (2026) | Stout - Imperial | 15.1% ABV | Goose Island Beer Co. | Chicago, IL",
     "Blanche de Bruxelles | Wheat Beer - Witbier | 4.5% ABV | 18 IBU | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Blanche de Bruxelles Rosée | Wheat Beer - Fruited | 4.5% ABV | Brasserie Lefebvre | Rebecq, Région Wallonne",
@@ -431,6 +428,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "3d0041d26c97cce41b2b53b29b86cbd49a61972e26ca8afd4b9aa84c3061e7a1",
-  "dataHash": "ddbd832d40c75679599e20e38feb7d1a5e39c3a8cc317da5ac2ae3e32c5246c1"
+  "hash": "683ade04e6fa7ea5f61bbf81a789f085b7a81192615aa2305cc197d93b256f3f",
+  "dataHash": "1a242fc104ba4146a2adf568e172497f2f138402a71f0ae3b752ea9b6ec0a81b"
 }
