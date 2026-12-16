@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-16T20:56:14.197808+00:00",
+  "fetchedAt": "2026-12-16T23:00:17.589423+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 16, 3:37 PM EST",
+  "updatedAt": "Dec 16, 5:11 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "377f52a7a04cc0f3a7a0a46bdad2b2804d95891c2e8fe45c5594899434ae8d2e",
+  "rawHtmlHash": "60c5cbf1d9c7a3df2b8ded3c6e1ae14bfa983cc1440e3ab2e79ce7df15760f22",
   "items": [
     {
       "name": "Beef And Broccoli",
@@ -195,7 +195,11 @@
       "ibu": "55 IBU",
       "brewery": "Hardywood Park Craft Brewery",
       "location": "Richmond, VA",
-      "serving_options": []
+      "serving_options": [
+        "4oz Draft $4.00",
+        "10oz Draft $7.95",
+        "16oz Draft $9.95"
+      ]
     },
     {
       "name": "Bourbon County Brand Tiramisu Cask Finish Stout (2026)",
@@ -428,6 +432,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "34c81a417720cea7b717dd14a3ae8d872dea94bd33b06c3010fdfa2de2767044",
-  "dataHash": "2c61f7de7a991fe1725151325ae3f2d0b60ff2111b92bf0bd7fce5e15abe3843"
+  "hash": "83dbbb8cf10a5bea41e6beea3c8556d0a3120b02a42a139a42ec5bde03359ff6",
+  "dataHash": "e500279cd5b2c4f1fb767a61514f766ea8ee31acac5a3f94010fbd396cc8e26b"
 }
