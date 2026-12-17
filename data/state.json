@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-17T20:21:15.873040+00:00",
+  "fetchedAt": "2026-12-17T23:31:14.569213+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 17, 3:04 PM EST",
+  "updatedAt": "Dec 17, 6:13 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "046e34b5967655685ef90c2131e2baf7b0c47b70b2dc055e3c60364413fa6c64",
+  "rawHtmlHash": "d9fb5069436ae8e038a9b4a481eef6eabd9d6c2ca2f93d91c2b793f619034900",
   "items": [
     {
       "name": "Gonzo (Firkin) (Cask)",
@@ -19,12 +19,12 @@
       ]
     },
     {
-      "name": "Beef And Broccoli",
+      "name": "Hopsmack!",
       "style": "IPA - Imperial",
-      "abv": "7.9% ABV",
-      "ibu": "",
-      "brewery": "RaR Brewing",
-      "location": "Cambridge, MD",
+      "abv": "7.8% ABV",
+      "ibu": "100 IBU",
+      "brewery": "Toppling Goliath Brewing Co.",
+      "location": "Decorah, IA",
       "serving_options": [
         "4oz Draft $3.50",
         "10oz Draft $5.95",
@@ -84,16 +84,15 @@
       ]
     },
     {
-      "name": "Winter Lager",
-      "style": "Lager - Winter",
-      "abv": "5.2% ABV",
+      "name": "Chouffe Framboise",
+      "style": "Fruit Beer",
+      "abv": "7% ABV",
       "ibu": "",
-      "brewery": "Trillium Brewing Company",
-      "location": "Canton, MA",
+      "brewery": "Brasserie d'Achouffe",
+      "location": "Houffalize, Région Wallonne",
       "serving_options": [
         "4oz Draft $3.50",
-        "10oz Draft $5.95",
-        "16oz Draft $7.95"
+        "10oz Draft $6.95"
       ]
     },
     {
@@ -413,12 +412,12 @@
   ],
   "lines": [
     "Gonzo (Firkin) (Cask) | Porter - Imperial / Double w/ Coffee and Vanilla | 10% ABV | 85 IBU | Flying Dog Brewery | Utica, NY",
-    "Beef And Broccoli | IPA - Imperial | 7.9% ABV | RaR Brewing | Cambridge, MD",
+    "Hopsmack! | IPA - Imperial | 7.8% ABV | 100 IBU | Toppling Goliath Brewing Co. | Decorah, IA",
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
     "Warmer Winter | Winter Warmer | 9.3% ABV | Rotunda Brewing Company | Annville, PA",
     "Brugse Zot Christmas Ale | Belgian Dubbel | 7.8% ABV | 27 IBU | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
     "Christmas Morning | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
-    "Winter Lager | Lager - Winter | 5.2% ABV | Trillium Brewing Company | Canton, MA",
+    "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "Abner | IPA - Imperial | 8.2% ABV | Hill Farmstead Brewery | Greensboro, VT",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
@@ -445,6 +444,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "0aaa03a5fc58d2926339039a5386e28c870a4cd02cf9d321c6a5d1dfde99cad6",
-  "dataHash": "071206d27afa346a08b843191beb1e69ce4fa4e5d976a14fe22bdbfa85502000"
+  "hash": "efa357827cf17d720095f162c9860ef55a01f2264e603788f1ad588717648a31",
+  "dataHash": "0fa9dfdbe378ad491d416af892e9b3c4d3c59f32787570ad1f8fb236fe46af3b"
 }
