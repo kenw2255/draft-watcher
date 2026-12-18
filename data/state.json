@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-17T23:31:14.569213+00:00",
+  "fetchedAt": "2026-12-18T18:41:13.450003+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 17, 6:13 PM EST",
+  "updatedAt": "Dec 18, 1:24 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "d9fb5069436ae8e038a9b4a481eef6eabd9d6c2ca2f93d91c2b793f619034900",
+  "rawHtmlHash": "ff11a8990ffd21ef5b79562c02916dd2a050acad31f4ceb8e8bcd3070e9ff0e5",
   "items": [
     {
       "name": "Gonzo (Firkin) (Cask)",
@@ -96,17 +96,13 @@
       ]
     },
     {
-      "name": "Abner",
+      "name": "Full Moon Bleak",
       "style": "IPA - Imperial",
       "abv": "8.2% ABV",
       "ibu": "",
-      "brewery": "Hill Farmstead Brewery",
-      "location": "Greensboro, VT",
-      "serving_options": [
-        "4oz Draft $4.00",
-        "10oz Draft $7.95",
-        "16oz Draft $9.95"
-      ]
+      "brewery": "Ever Grain Brewing Co.",
+      "location": "Camp Hill, PA",
+      "serving_options": []
     },
     {
       "name": "Doggie Claws (2018)",
@@ -213,9 +209,9 @@
       ]
     },
     {
-      "name": "Bourbon County Brand Tiramisu Cask Finish Stout (2026)",
+      "name": "Bourbon County Brand Apple Crisp Stout (2026)",
       "style": "Stout - Imperial",
-      "abv": "15.1% ABV",
+      "abv": "13.9% ABV",
       "ibu": "",
       "brewery": "Goose Island Beer Co.",
       "location": "Chicago, IL",
@@ -418,7 +414,7 @@
     "Brugse Zot Christmas Ale | Belgian Dubbel | 7.8% ABV | 27 IBU | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
     "Christmas Morning | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
     "Chouffe Framboise | Fruit Beer | 7% ABV | Brasserie d'Achouffe | Houffalize, Région Wallonne",
-    "Abner | IPA - Imperial | 8.2% ABV | Hill Farmstead Brewery | Greensboro, VT",
+    "Full Moon Bleak | IPA - Imperial | 8.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
     "Brewer's Cut | IPA - Imperial | 8% ABV | New Trail Brewing Co. | Williamsport, PA",
@@ -427,7 +423,7 @@
     "Celebration (2026) | IPA - American | 6.8% ABV | 65 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Samichlaus Classic (2016) | Malt Liquor | 14% ABV | 20 IBU | Schloss Eggenberg | Eggenberg, Oberösterreich",
     "Chocolate Peppermint Stout (2026) | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
-    "Bourbon County Brand Tiramisu Cask Finish Stout (2026) | Stout - Imperial | 15.1% ABV | Goose Island Beer Co. | Chicago, IL",
+    "Bourbon County Brand Apple Crisp Stout (2026) | Stout - Imperial | 13.9% ABV | Goose Island Beer Co. | Chicago, IL",
     "Blanche de Bruxelles | Wheat Beer - Witbier | 4.5% ABV | 18 IBU | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Blanche de Bruxelles Rosée | Wheat Beer - Fruited | 4.5% ABV | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Chimay 150 (Green) | Belgian Strong Golden Ale | 10% ABV | 31 IBU | Bières de Chimay | Chimay, Région Wallonne",
@@ -444,6 +440,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "efa357827cf17d720095f162c9860ef55a01f2264e603788f1ad588717648a31",
-  "dataHash": "0fa9dfdbe378ad491d416af892e9b3c4d3c59f32787570ad1f8fb236fe46af3b"
+  "hash": "39d6c66a2a1578f618335699e34a65907180d3e49045290e8d91b22dc610b59b",
+  "dataHash": "23a7f67b5f899f99bcf1bde42628404d2e7c0c22c478ed8294f7cb32a1cdba8d"
 }
