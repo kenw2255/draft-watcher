@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-19T02:00:20.679916+00:00",
+  "fetchedAt": "2026-12-20T23:26:14.270113+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 18, 8:41 PM EST",
+  "updatedAt": "Dec 20, 6:08 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "1d2e677271ec35031db9119c199fda72d6b1636b34f90ba7ca7d783b58c747aa",
+  "rawHtmlHash": "5dd9adaf2b894d0aa25e98d5637dec4a001615f09e08d655d86c89403c9becb8",
   "items": [
     {
       "name": "Gonzo (Firkin) (Cask)",
@@ -170,10 +170,10 @@
       ]
     },
     {
-      "name": "Celebration (2026)",
-      "style": "IPA - American",
-      "abv": "6.8% ABV",
-      "ibu": "65 IBU",
+      "name": "Ruthless Rye IPA",
+      "style": "IPA - Rye",
+      "abv": "6.6% ABV",
+      "ibu": "55 IBU",
       "brewery": "Sierra Nevada Brewing Co.",
       "location": "Chico, CA",
       "serving_options": [
@@ -420,7 +420,7 @@
     "Vicinity | IPA - Imperial | 8% ABV | 65 IBU | Trillium Brewing Company | Canton, MA",
     "Hail Santa | IPA - Rye | 6.4% ABV | Tired Hands Brewing Company | Ardmore, PA",
     "12 Days of Christmas Ale | Belgian Dubbel | 7.1% ABV | The Bruery | Placentia, CA",
-    "Celebration (2026) | IPA - American | 6.8% ABV | 65 IBU | Sierra Nevada Brewing Co. | Chico, CA",
+    "Ruthless Rye IPA | IPA - Rye | 6.6% ABV | 55 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Samichlaus Classic (2016) | Malt Liquor | 14% ABV | 20 IBU | Schloss Eggenberg | Eggenberg, Oberösterreich",
     "Chocolate Peppermint Stout (2026) | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
     "Bourbon County Brand Apple Crisp Stout (2026) | Stout - Imperial | 13.9% ABV | Goose Island Beer Co. | Chicago, IL",
@@ -440,6 +440,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "d65a534f67511683fb846f4c8dac4ebf5e26ca9990f6ae543443a27538205f7a",
-  "dataHash": "e6a76b3b4648907807338faafc05b0cd31c805fa127ceb9388f6c913234e639c"
+  "hash": "7776c4c8a9783e50a7c0ca5d886c627c0384a3fd8911a331da5d0471c44fc444",
+  "dataHash": "6258c6391b270c35c155cd58d596f8c96ec700214ba33cb02189129e1530833d"
 }
