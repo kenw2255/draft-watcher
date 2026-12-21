@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-20T23:26:14.270113+00:00",
+  "fetchedAt": "2026-12-21T17:00:26.872910+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 20, 6:08 PM EST",
+  "updatedAt": "Dec 21, 11:10 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "5dd9adaf2b894d0aa25e98d5637dec4a001615f09e08d655d86c89403c9becb8",
+  "rawHtmlHash": "aa9efa3ccda4af93ea13055a70b3e2d4b3b736d5eec565f18c1015920730ff6a",
   "items": [
     {
       "name": "Gonzo (Firkin) (Cask)",
@@ -389,8 +389,8 @@
       "brewery": "Delirium - Huyghe Brewery",
       "location": "Melle, Vlaams Gewest",
       "serving_options": [
-        "4oz Draft $3.50",
-        "10oz Draft $7.95"
+        "4oz Draft $4.50",
+        "10oz Draft $8.95"
       ]
     },
     {
@@ -401,8 +401,8 @@
       "brewery": "Delirium - Huyghe Brewery",
       "location": "Melle, Vlaams Gewest",
       "serving_options": [
-        "4oz Draft $3.50",
-        "10oz Draft $6.95"
+        "4oz Draft $4.00",
+        "10oz Draft $7.95"
       ]
     }
   ],
@@ -440,6 +440,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "7776c4c8a9783e50a7c0ca5d886c627c0384a3fd8911a331da5d0471c44fc444",
-  "dataHash": "6258c6391b270c35c155cd58d596f8c96ec700214ba33cb02189129e1530833d"
+  "hash": "63a973195d266695a1d42a5cb2396f24ba171fe835f09ff9279e436375de644f",
+  "dataHash": "1aa324ddd2004d47544dccdd5da417086867fc08a05f96ee714accf9126185c2"
 }
