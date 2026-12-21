@@ -1,28 +1,16 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-21T17:00:26.872910+00:00",
+  "fetchedAt": "2026-12-21T22:00:27.204151+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 21, 11:10 AM EST",
+  "updatedAt": "Dec 21, 4:47 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "aa9efa3ccda4af93ea13055a70b3e2d4b3b736d5eec565f18c1015920730ff6a",
+  "rawHtmlHash": "d114124d951e62fe1377b4bb5bf8c12c1731538931fb8c0cd44dcb7b1d0ca03f",
   "items": [
     {
-      "name": "Gonzo (Firkin) (Cask)",
-      "style": "Porter - Imperial / Double w/ Coffee and Vanilla",
-      "abv": "10% ABV",
-      "ibu": "85 IBU",
-      "brewery": "Flying Dog Brewery",
-      "location": "Utica, NY",
-      "serving_options": [
-        "10oz Draft $7.95",
-        "16oz Draft $9.95"
-      ]
-    },
-    {
-      "name": "Hopsmack!",
+      "name": "Lions, Dinos & Bears. Oh My!",
       "style": "IPA - Imperial",
-      "abv": "7.8% ABV",
-      "ibu": "100 IBU",
+      "abv": "8% ABV",
+      "ibu": "",
       "brewery": "Toppling Goliath Brewing Co.",
       "location": "Decorah, IA",
       "serving_options": [
@@ -407,8 +395,7 @@
     }
   ],
   "lines": [
-    "Gonzo (Firkin) (Cask) | Porter - Imperial / Double w/ Coffee and Vanilla | 10% ABV | 85 IBU | Flying Dog Brewery | Utica, NY",
-    "Hopsmack! | IPA - Imperial | 7.8% ABV | 100 IBU | Toppling Goliath Brewing Co. | Decorah, IA",
+    "Lions, Dinos & Bears. Oh My! | IPA - Imperial | 8% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
     "Warmer Winter | Winter Warmer | 9.3% ABV | Rotunda Brewing Company | Annville, PA",
     "Brugse Zot Christmas Ale | Belgian Dubbel | 7.8% ABV | 27 IBU | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
@@ -440,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "63a973195d266695a1d42a5cb2396f24ba171fe835f09ff9279e436375de644f",
-  "dataHash": "1aa324ddd2004d47544dccdd5da417086867fc08a05f96ee714accf9126185c2"
+  "hash": "07398ddd8b090572c03d0ec34d40e07776d93d89c6b6cdf33cb8d79fb42ab544",
+  "dataHash": "5910a36ff777c493d62f295302f70699ea941d2d205c5717e17752714f91f4f6"
 }
