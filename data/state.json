@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-21T22:00:27.204151+00:00",
+  "fetchedAt": "2026-12-23T16:26:17.714833+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 21, 4:47 PM EST",
+  "updatedAt": "Dec 23, 11:10 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "d114124d951e62fe1377b4bb5bf8c12c1731538931fb8c0cd44dcb7b1d0ca03f",
+  "rawHtmlHash": "aac8c5cad88c96dfa83ccda067d6fc2c45483e913cb460ee03fd7f7ec65e7008",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -184,16 +184,16 @@
       ]
     },
     {
-      "name": "Chocolate Peppermint Stout (2026)",
+      "name": "Gingerbread Stout",
       "style": "Stout - Imperial",
       "abv": "9.2% ABV",
       "ibu": "55 IBU",
       "brewery": "Hardywood Park Craft Brewery",
       "location": "Richmond, VA",
       "serving_options": [
-        "4oz Draft $4.00",
-        "10oz Draft $7.95",
-        "16oz Draft $9.95"
+        "4oz Draft $3.50",
+        "10oz Draft $5.95",
+        "16oz Draft $7.95"
       ]
     },
     {
@@ -409,7 +409,7 @@
     "12 Days of Christmas Ale | Belgian Dubbel | 7.1% ABV | The Bruery | Placentia, CA",
     "Ruthless Rye IPA | IPA - Rye | 6.6% ABV | 55 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Samichlaus Classic (2016) | Malt Liquor | 14% ABV | 20 IBU | Schloss Eggenberg | Eggenberg, Oberösterreich",
-    "Chocolate Peppermint Stout (2026) | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
+    "Gingerbread Stout | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
     "Bourbon County Brand Apple Crisp Stout (2026) | Stout - Imperial | 13.9% ABV | Goose Island Beer Co. | Chicago, IL",
     "Blanche de Bruxelles | Wheat Beer - Witbier | 4.5% ABV | 18 IBU | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Blanche de Bruxelles Rosée | Wheat Beer - Fruited | 4.5% ABV | Brasserie Lefebvre | Rebecq, Région Wallonne",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "07398ddd8b090572c03d0ec34d40e07776d93d89c6b6cdf33cb8d79fb42ab544",
-  "dataHash": "5910a36ff777c493d62f295302f70699ea941d2d205c5717e17752714f91f4f6"
+  "hash": "2f398432607aa8889933744c8918a76d01f782eeda02edce59d93f85b43e2cef",
+  "dataHash": "c05a3ba7116f9ed70f7b63a79427d42da4ba31f07076f3de37c23b3972b148dd"
 }
