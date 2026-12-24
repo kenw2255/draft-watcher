@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-24T02:00:25.296380+00:00",
+  "fetchedAt": "2026-12-24T16:00:29.600539+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 23, 8:48 PM EST",
+  "updatedAt": "Dec 24, 10:52 AM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "b2c8f52c7fe044bacbd5f7678b8ff19b39405b655395a11f3cf26a8bc5ae2f1d",
+  "rawHtmlHash": "41c1fe53849760ac88c2da7eb4f22ab7cb37d0baa4484e02d9605fed35bf308e",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -119,16 +119,16 @@
       ]
     },
     {
-      "name": "Vicinity",
+      "name": "Dinner",
       "style": "IPA - Imperial",
-      "abv": "8% ABV",
-      "ibu": "65 IBU",
-      "brewery": "Trillium Brewing Company",
-      "location": "Canton, MA",
+      "abv": "8.2% ABV",
+      "ibu": "",
+      "brewery": "Maine Beer Company",
+      "location": "Freeport, ME",
       "serving_options": [
-        "4oz Draft $3.50",
-        "10oz Draft $5.95",
-        "16oz Draft $7.95"
+        "4oz Draft $4.00",
+        "10oz Draft $7.95",
+        "16oz Draft $9.95"
       ]
     },
     {
@@ -404,7 +404,7 @@
     "Full Moon Bleak | IPA - Imperial | 8.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
-    "Vicinity | IPA - Imperial | 8% ABV | 65 IBU | Trillium Brewing Company | Canton, MA",
+    "Dinner | IPA - Imperial | 8.2% ABV | Maine Beer Company | Freeport, ME",
     "Skootch | IPA - New England | 7.4% ABV | Bonn Place Brewing Co. | Bethlehem, PA",
     "Nutcracker Ale | Winter Warmer | 5.9% ABV | Prison City Brewing | Auburn, NY",
     "Ruthless Rye IPA | IPA - Rye | 6.6% ABV | 55 IBU | Sierra Nevada Brewing Co. | Chico, CA",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "3bb53e8477065c0065910adfe7b01b44ffdff0a2b634feae524cad18f50cdcd6",
-  "dataHash": "7c6671ca5cf17fbef08e45cc8640903bf7fa2ee479b54085fba8ee82980f3744"
+  "hash": "83b5aa1e28dd8b2d9e93862c4a0cd7bf5ba47e0e6bd00ce79d5f13d786243291",
+  "dataHash": "1552fc9a1e7cd6eb7aa58a98dff41af60da59b658612eeb574be31bc367a5b0a"
 }
