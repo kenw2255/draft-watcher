@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-24T16:00:29.600539+00:00",
+  "fetchedAt": "2026-12-24T20:21:09.372361+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 24, 10:52 AM EST",
+  "updatedAt": "Dec 24, 3:02 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "41c1fe53849760ac88c2da7eb4f22ab7cb37d0baa4484e02d9605fed35bf308e",
+  "rawHtmlHash": "77dcf28301488430ae5cb5a279cdd3faed090da0a958eaeb3925f69613614d14",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -46,16 +46,16 @@
       ]
     },
     {
-      "name": "Brugse Zot Christmas Ale",
-      "style": "Belgian Dubbel",
-      "abv": "7.8% ABV",
-      "ibu": "27 IBU",
+      "name": "Straffe Hendrik Xmas Blend (2026)",
+      "style": "Winter Ale",
+      "abv": "11% ABV",
+      "ibu": "",
       "brewery": "Brouwerij De Halve Maan",
       "location": "Brugge, Vlaams Gewest",
       "serving_options": [
-        "4oz Draft $4.00",
-        "10oz Draft $7.95",
-        "16oz Draft $9.95"
+        "4oz Draft $5.50",
+        "10oz Draft $10.95",
+        "16oz Draft $12.95"
       ]
     },
     {
@@ -398,7 +398,7 @@
     "Lions, Dinos & Bears. Oh My! | IPA - Imperial | 8% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
     "Warmer Winter | Winter Warmer | 9.3% ABV | Rotunda Brewing Company | Annville, PA",
-    "Brugse Zot Christmas Ale | Belgian Dubbel | 7.8% ABV | 27 IBU | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
+    "Straffe Hendrik Xmas Blend (2026) | Winter Ale | 11% ABV | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
     "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
     "Chouffe Cherry | Fruit Beer | 8% ABV | 10 IBU | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "Full Moon Bleak | IPA - Imperial | 8.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "83b5aa1e28dd8b2d9e93862c4a0cd7bf5ba47e0e6bd00ce79d5f13d786243291",
-  "dataHash": "1552fc9a1e7cd6eb7aa58a98dff41af60da59b658612eeb574be31bc367a5b0a"
+  "hash": "487d91702f3d83b57bba57c712e2c30f2fdc400a067be000f83ff7b2e846c4e5",
+  "dataHash": "6688f3d948662efd3094e583500262fef8c85a62c0b286a74e4ebe4a06ce7f48"
 }
