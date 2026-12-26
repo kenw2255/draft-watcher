@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-24T20:21:09.372361+00:00",
+  "fetchedAt": "2026-12-26T20:00:28.501476+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 24, 3:02 PM EST",
+  "updatedAt": "Dec 26, 2:41 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "77dcf28301488430ae5cb5a279cdd3faed090da0a958eaeb3925f69613614d14",
+  "rawHtmlHash": "1e198ecfcbc8b0f81b6cff412e7b0107d4744fcf5eb8bce95651307264934a95",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -119,12 +119,12 @@
       ]
     },
     {
-      "name": "Dinner",
+      "name": "Swish",
       "style": "IPA - Imperial",
-      "abv": "8.2% ABV",
-      "ibu": "",
-      "brewery": "Maine Beer Company",
-      "location": "Freeport, ME",
+      "abv": "8% ABV",
+      "ibu": "80 IBU",
+      "brewery": "Bissell Brothers Brewing Company",
+      "location": "Portland, ME",
       "serving_options": [
         "4oz Draft $4.00",
         "10oz Draft $7.95",
@@ -404,7 +404,7 @@
     "Full Moon Bleak | IPA - Imperial | 8.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
-    "Dinner | IPA - Imperial | 8.2% ABV | Maine Beer Company | Freeport, ME",
+    "Swish | IPA - Imperial | 8% ABV | 80 IBU | Bissell Brothers Brewing Company | Portland, ME",
     "Skootch | IPA - New England | 7.4% ABV | Bonn Place Brewing Co. | Bethlehem, PA",
     "Nutcracker Ale | Winter Warmer | 5.9% ABV | Prison City Brewing | Auburn, NY",
     "Ruthless Rye IPA | IPA - Rye | 6.6% ABV | 55 IBU | Sierra Nevada Brewing Co. | Chico, CA",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "487d91702f3d83b57bba57c712e2c30f2fdc400a067be000f83ff7b2e846c4e5",
-  "dataHash": "6688f3d948662efd3094e583500262fef8c85a62c0b286a74e4ebe4a06ce7f48"
+  "hash": "ec34ef73060773a897c90d35fc93c8632f66b24765174bd0c27040dfe183ec85",
+  "dataHash": "19fdc4a6310c1a317fe902bfc9fc97908cb5b43230a5417ae2d71f61139fe89a"
 }
