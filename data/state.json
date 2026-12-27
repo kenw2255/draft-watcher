@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-26T20:00:28.501476+00:00",
+  "fetchedAt": "2026-12-27T00:00:29.303070+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 26, 2:41 PM EST",
+  "updatedAt": "Dec 26, 6:59 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "1e198ecfcbc8b0f81b6cff412e7b0107d4744fcf5eb8bce95651307264934a95",
+  "rawHtmlHash": "3eaa7b38026cd26219e186e012aa24df91e98d731560f03f93926b9e361415a1",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -33,16 +33,16 @@
       ]
     },
     {
-      "name": "Warmer Winter",
-      "style": "Winter Warmer",
-      "abv": "9.3% ABV",
+      "name": "Brother Soigné (08/20/2026)",
+      "style": "Farmhouse Ale - Saison",
+      "abv": "5% ABV",
       "ibu": "",
-      "brewery": "Rotunda Brewing Company",
-      "location": "Annville, PA",
+      "brewery": "Hill Farmstead Brewery",
+      "location": "Greensboro, VT",
       "serving_options": [
-        "4oz Draft $3.00",
-        "10oz Draft $4.95",
-        "16oz Draft $5.95"
+        "4oz Draft $4.50",
+        "10oz Draft $8.95",
+        "16oz Draft $10.95"
       ]
     },
     {
@@ -397,7 +397,7 @@
   "lines": [
     "Lions, Dinos & Bears. Oh My! | IPA - Imperial | 8% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
-    "Warmer Winter | Winter Warmer | 9.3% ABV | Rotunda Brewing Company | Annville, PA",
+    "Brother Soigné (08/20/2026) | Farmhouse Ale - Saison | 5% ABV | Hill Farmstead Brewery | Greensboro, VT",
     "Straffe Hendrik Xmas Blend (2026) | Winter Ale | 11% ABV | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
     "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
     "Chouffe Cherry | Fruit Beer | 8% ABV | 10 IBU | Brasserie d'Achouffe | Houffalize, Région Wallonne",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "ec34ef73060773a897c90d35fc93c8632f66b24765174bd0c27040dfe183ec85",
-  "dataHash": "19fdc4a6310c1a317fe902bfc9fc97908cb5b43230a5417ae2d71f61139fe89a"
+  "hash": "2f58bcea497ab14549683d4063df7d38b050d933bb473bb1c3fe184945d70a26",
+  "dataHash": "fb82fbc89691ad1d55196a8cd58bc9c32c4fcd58a57b6af86183782ba3724039"
 }
