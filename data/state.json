@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-27T00:00:29.303070+00:00",
+  "fetchedAt": "2026-12-27T22:26:15.956211+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 26, 6:59 PM EST",
+  "updatedAt": "Dec 27, 5:07 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "3eaa7b38026cd26219e186e012aa24df91e98d731560f03f93926b9e361415a1",
+  "rawHtmlHash": "fdbb57d1ccd40c8af2bfb269be3ceaa05f18e75132db9ab9cd15c3fb705988de",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -358,9 +358,9 @@
       ]
     },
     {
-      "name": "Christmas Ale",
-      "style": "Winter Ale",
-      "abv": "10% ABV",
+      "name": "Prior 8",
+      "style": "Belgian Dubbel",
+      "abv": "8% ABV",
       "ibu": "20 IBU",
       "brewery": "Brouwerij St.Bernardus",
       "location": "Poperinge, Vlaams Gewest",
@@ -423,10 +423,10 @@
     "Rothaus Pils / Tannen Zäpfle | Pilsner - German | 5.1% ABV | 32 IBU | Badische Staatsbrauerei Rothaus | Grafenhausen, Baden-Württemberg",
     "Reissdorf Kölsch | Kölsch | 4.8% ABV | 21 IBU | Privat-Brauerei Heinrich Reissdorf | Cologne, Nordrhein-Westfalen",
     "Abt 12 Nitro | Belgian Quadrupel | 10% ABV | Brouwerij St.Bernardus | Poperinge, Vlaams Gewest",
-    "Christmas Ale | Winter Ale | 10% ABV | 20 IBU | Brouwerij St.Bernardus | Poperinge, Vlaams Gewest",
+    "Prior 8 | Belgian Dubbel | 8% ABV | 20 IBU | Brouwerij St.Bernardus | Poperinge, Vlaams Gewest",
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "2f58bcea497ab14549683d4063df7d38b050d933bb473bb1c3fe184945d70a26",
-  "dataHash": "fb82fbc89691ad1d55196a8cd58bc9c32c4fcd58a57b6af86183782ba3724039"
+  "hash": "b300c3e271f4668f590d1f28146be44ededd3d6d453f1fd6fcfa0bd6a92b6f04",
+  "dataHash": "19c96a77e759e74c65fbe89b6c9f0e50c36447cf12365b95e9f0b5961884a08f"
 }
