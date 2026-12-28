@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-27T22:26:15.956211+00:00",
+  "fetchedAt": "2026-12-28T23:00:35.128331+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 27, 5:07 PM EST",
+  "updatedAt": "Dec 28, 5:57 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "fdbb57d1ccd40c8af2bfb269be3ceaa05f18e75132db9ab9cd15c3fb705988de",
+  "rawHtmlHash": "b12ff116a8af32b56c516ad6ae169ac5ac3069d54dc38fc3eafefe6716ff84dd",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -197,9 +197,9 @@
       ]
     },
     {
-      "name": "Bourbon County Brand Apple Crisp Stout (2026)",
+      "name": "Bourbon County Brand Stout (2026)",
       "style": "Stout - Imperial",
-      "abv": "13.9% ABV",
+      "abv": "14.2% ABV",
       "ibu": "",
       "brewery": "Goose Island Beer Co.",
       "location": "Chicago, IL",
@@ -410,7 +410,7 @@
     "Ruthless Rye IPA | IPA - Rye | 6.6% ABV | 55 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Samichlaus Classic (2016) | Malt Liquor | 14% ABV | 20 IBU | Schloss Eggenberg | Eggenberg, Oberösterreich",
     "Gingerbread Stout | Stout - Imperial | 9.2% ABV | 55 IBU | Hardywood Park Craft Brewery | Richmond, VA",
-    "Bourbon County Brand Apple Crisp Stout (2026) | Stout - Imperial | 13.9% ABV | Goose Island Beer Co. | Chicago, IL",
+    "Bourbon County Brand Stout (2026) | Stout - Imperial | 14.2% ABV | Goose Island Beer Co. | Chicago, IL",
     "Blanche de Bruxelles | Wheat Beer - Witbier | 4.5% ABV | 18 IBU | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Blanche de Bruxelles Rosée | Wheat Beer - Fruited | 4.5% ABV | Brasserie Lefebvre | Rebecq, Région Wallonne",
     "Chimay 150 (Green) | Belgian Strong Golden Ale | 10% ABV | 31 IBU | Bières de Chimay | Chimay, Région Wallonne",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "b300c3e271f4668f590d1f28146be44ededd3d6d453f1fd6fcfa0bd6a92b6f04",
-  "dataHash": "19c96a77e759e74c65fbe89b6c9f0e50c36447cf12365b95e9f0b5961884a08f"
+  "hash": "4b809db5e1856af07c399bd2ed6b62d132bafb1bd3a54fb5eaa17f23bb7830b4",
+  "dataHash": "2af76af065376cc65e88378479518ecd677f8a942499e14f55a5d8bc7964d7b7"
 }
