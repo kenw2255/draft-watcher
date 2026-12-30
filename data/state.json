@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-30T22:00:50.389841+00:00",
+  "fetchedAt": "2026-12-30T23:00:54.200564+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 30, 4:20 PM EST",
+  "updatedAt": "Dec 30, 5:50 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "632f519515c2c247bdee1efc1f0414204dd8aa7b373eed7c371f614b7c67f1c0",
+  "rawHtmlHash": "d2b75e01a68902e8c77a2cd962b9ee762fb182c53497dfba98c10aee988896b6",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -119,16 +119,16 @@
       ]
     },
     {
-      "name": "Swish",
-      "style": "IPA - Imperial",
-      "abv": "8% ABV",
-      "ibu": "80 IBU",
-      "brewery": "Bissell Brothers Brewing Company",
-      "location": "Portland, ME",
+      "name": "Missile Toad",
+      "style": "IPA - Triple New England",
+      "abv": "10.5% ABV",
+      "ibu": "",
+      "brewery": "Ever Grain Brewing Co.",
+      "location": "Camp Hill, PA",
       "serving_options": [
-        "4oz Draft $4.00",
-        "10oz Draft $7.95",
-        "16oz Draft $9.95"
+        "4oz Draft $3.50",
+        "10oz Draft $5.95",
+        "16oz Draft $7.95"
       ]
     },
     {
@@ -404,7 +404,7 @@
     "Full Moon Bleak | IPA - Imperial | 8.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
-    "Swish | IPA - Imperial | 8% ABV | 80 IBU | Bissell Brothers Brewing Company | Portland, ME",
+    "Missile Toad | IPA - Triple New England | 10.5% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Christmas Spruce | IPA - American | 6% ABV | Rotunda Brewing Company | Annville, PA",
     "Nutcracker Ale | Winter Warmer | 5.9% ABV | Prison City Brewing | Auburn, NY",
     "Ruthless Rye IPA | IPA - Rye | 6.6% ABV | 55 IBU | Sierra Nevada Brewing Co. | Chico, CA",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "17747cb12ae374c05d978f8ff9b4ea311eeb600d9a0fc46fe4ca850e6f6a88b5",
-  "dataHash": "c7698070bbe2330deb22d4968c3340d9b27f99877eda36115287f6b879b99c1c"
+  "hash": "949dd88d28c5b30ec153c51c35a9acf52366308302f84b7d59c4129c2ff1bfd9",
+  "dataHash": "3c302db9f77e493c08c53ed9e02bf97fb736856c20512a2b96644d2f07a3f1d1"
 }
