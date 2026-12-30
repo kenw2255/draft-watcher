@@ -1,11 +1,24 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-28T23:00:35.128331+00:00",
+  "fetchedAt": "2026-12-30T21:01:07.615015+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 28, 5:57 PM EST",
+  "updatedAt": "Dec 30, 3:33 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "b12ff116a8af32b56c516ad6ae169ac5ac3069d54dc38fc3eafefe6716ff84dd",
+  "rawHtmlHash": "36e3669355114c6455f55195c196e108f2c4c03947319ac0513263f7d5f799c2",
   "items": [
+    {
+      "name": "Christmas Spruce",
+      "style": "IPA - American",
+      "abv": "6% ABV",
+      "ibu": "",
+      "brewery": "Rotunda Brewing Company",
+      "location": "Annville, PA",
+      "serving_options": [
+        "4oz Draft $3.50",
+        "10oz Draft $5.95",
+        "16oz Draft $7.95"
+      ]
+    },
     {
       "name": "Lions, Dinos & Bears. Oh My!",
       "style": "IPA - Imperial",
@@ -129,19 +142,6 @@
         "4oz Draft $4.00",
         "10oz Draft $7.95",
         "16oz Draft $9.95"
-      ]
-    },
-    {
-      "name": "Skootch",
-      "style": "IPA - New England",
-      "abv": "7.4% ABV",
-      "ibu": "",
-      "brewery": "Bonn Place Brewing Co.",
-      "location": "Bethlehem, PA",
-      "serving_options": [
-        "4oz Draft $3.00",
-        "10oz Draft $4.95",
-        "16oz Draft $5.95"
       ]
     },
     {
@@ -395,6 +395,7 @@
     }
   ],
   "lines": [
+    "Christmas Spruce | IPA - American | 6% ABV | Rotunda Brewing Company | Annville, PA",
     "Lions, Dinos & Bears. Oh My! | IPA - Imperial | 8% ABV | Toppling Goliath Brewing Co. | Decorah, IA",
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
     "Brother Soigné (08/20/2026) | Farmhouse Ale - Saison | 5% ABV | Hill Farmstead Brewery | Greensboro, VT",
@@ -405,7 +406,6 @@
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
     "Swish | IPA - Imperial | 8% ABV | 80 IBU | Bissell Brothers Brewing Company | Portland, ME",
-    "Skootch | IPA - New England | 7.4% ABV | Bonn Place Brewing Co. | Bethlehem, PA",
     "Nutcracker Ale | Winter Warmer | 5.9% ABV | Prison City Brewing | Auburn, NY",
     "Ruthless Rye IPA | IPA - Rye | 6.6% ABV | 55 IBU | Sierra Nevada Brewing Co. | Chico, CA",
     "Samichlaus Classic (2016) | Malt Liquor | 14% ABV | 20 IBU | Schloss Eggenberg | Eggenberg, Oberösterreich",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "4b809db5e1856af07c399bd2ed6b62d132bafb1bd3a54fb5eaa17f23bb7830b4",
-  "dataHash": "2af76af065376cc65e88378479518ecd677f8a942499e14f55a5d8bc7964d7b7"
+  "hash": "cf788eb8127e23cb1a7ec8dbaf7ca75e67fe6af1582155201548ef6781334d07",
+  "dataHash": "7f9b99025581a61eeaf20d2f2562f68f2845625544ae33b02790eca7ddc877db"
 }
