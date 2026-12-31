@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-31T00:00:52.477898+00:00",
+  "fetchedAt": "2026-12-31T20:00:50.467060+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 30, 6:02 PM EST",
+  "updatedAt": "Dec 31, 2:52 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "00b97f3e24bd34dd503d9781880959b0ed48fcaed9f2a925a088da465e8afbf2",
+  "rawHtmlHash": "5bef55fb6fd15e75f6e2c0651f2c609486376a4d66b5566f664623f89beb68be",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -284,10 +284,10 @@
       ]
     },
     {
-      "name": "Weihenstephaner Kristallweissbier",
-      "style": "Wheat Beer - Kristallweizen",
-      "abv": "5.4% ABV",
-      "ibu": "16 IBU",
+      "name": "Weihenstephaner Original",
+      "style": "Lager - Helles",
+      "abv": "5.1% ABV",
+      "ibu": "21 IBU",
       "brewery": "Bayerische Staatsbrauerei Weihenstephan",
       "location": "Freising, Bayern",
       "serving_options": [
@@ -417,7 +417,7 @@
     "Chimay Grande Réserve (Blue) | Belgian Strong Dark Ale | 9% ABV | 35 IBU | Bières de Chimay | Chimay, Région Wallonne",
     "Chimay Cinq Cents (White) | Belgian Tripel | 8% ABV | 38 IBU | Bières de Chimay | Chimay, Région Wallonne",
     "Chimay Première (Red) | Belgian Dubbel | 7% ABV | 19 IBU | Bières de Chimay | Chimay, Région Wallonne",
-    "Weihenstephaner Kristallweissbier | Wheat Beer - Kristallweizen | 5.4% ABV | 16 IBU | Bayerische Staatsbrauerei Weihenstephan | Freising, Bayern",
+    "Weihenstephaner Original | Lager - Helles | 5.1% ABV | 21 IBU | Bayerische Staatsbrauerei Weihenstephan | Freising, Bayern",
     "Weihenstephaner Hefeweissbier | Wheat Beer - Hefeweizen | 5.4% ABV | 14 IBU | Bayerische Staatsbrauerei Weihenstephan | Freising, Bayern",
     "Weihenstephaner Hefeweissbier Dunkel | Wheat Beer - Dunkelweizen | 5.3% ABV | 14 IBU | Bayerische Staatsbrauerei Weihenstephan | Freising, Bayern",
     "Rothaus Pils / Tannen Zäpfle | Pilsner - German | 5.1% ABV | 32 IBU | Badische Staatsbrauerei Rothaus | Grafenhausen, Baden-Württemberg",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "74cd86e501c4af72cd5e6dc73d46eb57745a1adb2ffbed9d6a60f489787af872",
-  "dataHash": "ffc18ea435ab58b54b62656cc5302f543cabbc9dfe1de1226b0df4284780a0ee"
+  "hash": "49e72191ac5475790f6e4210441b1e0dc78fbf9762a1d17872c8d2b1c0bf6ce7",
+  "dataHash": "25ea45fe582c1541b6db3dc4f8019acf74b6d3e10978d6fb93dc9ccc2a8eeb3b"
 }
