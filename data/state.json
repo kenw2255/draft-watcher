@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2026-12-31T20:00:50.467060+00:00",
+  "fetchedAt": "2027-01-02T01:01:08.903038+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Dec 31, 2:52 PM EST",
+  "updatedAt": "Jan 1, 7:09 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "5bef55fb6fd15e75f6e2c0651f2c609486376a4d66b5566f664623f89beb68be",
+  "rawHtmlHash": "6842d5281bf3f8cea69f431e9cd4375e3857302737e8af928a7a5a10b2dc8153",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -59,12 +59,12 @@
       ]
     },
     {
-      "name": "Winter Blend",
-      "style": "Cider - Herbed",
-      "abv": "6.5% ABV",
+      "name": "Doc's Draft Hard Pear Cider",
+      "style": "Cider - Perry",
+      "abv": "5.5% ABV",
       "ibu": "",
-      "brewery": "Downeast Cider House",
-      "location": "Boston, MA",
+      "brewery": "Warwick Valley Winery & Distillery",
+      "location": "Warwick, NY",
       "serving_options": [
         "4oz Draft $3.00",
         "10oz Draft $4.95",
@@ -399,7 +399,7 @@
     "Santa's Private Reserve | Stout - American | 5.7% ABV | Rogue Ales | Newport, OR",
     "Brother Soigné (08/20/2026) | Farmhouse Ale - Saison | 5% ABV | Hill Farmstead Brewery | Greensboro, VT",
     "Straffe Hendrik Xmas Blend (2026) | Winter Ale | 11% ABV | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
-    "Winter Blend | Cider - Herbed | 6.5% ABV | Downeast Cider House | Boston, MA",
+    "Doc's Draft Hard Pear Cider | Cider - Perry | 5.5% ABV | Warwick Valley Winery & Distillery | Warwick, NY",
     "Chouffe Cherry | Fruit Beer | 8% ABV | 10 IBU | Brasserie d'Achouffe | Houffalize, Région Wallonne",
     "Full Moon Bleak | IPA - Imperial | 8.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "49e72191ac5475790f6e4210441b1e0dc78fbf9762a1d17872c8d2b1c0bf6ce7",
-  "dataHash": "25ea45fe582c1541b6db3dc4f8019acf74b6d3e10978d6fb93dc9ccc2a8eeb3b"
+  "hash": "db758e444e6f425706f56fdb010269b813c4b6df799bbfb5b6e559c72c1f5b64",
+  "dataHash": "0d8884cea6452e847a7845a8aefd96b0279e2c661e7f97d1d4298ce9c7330ca4"
 }
