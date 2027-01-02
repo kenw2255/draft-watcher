@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://business.untappd.com/locations/139/themes/340/js",
-  "fetchedAt": "2027-01-02T01:01:08.903038+00:00",
+  "fetchedAt": "2027-01-02T19:00:53.925486+00:00",
   "title": "Beers on Draft",
-  "updatedAt": "Jan 1, 7:09 PM EST",
+  "updatedAt": "Jan 2, 1:54 PM EST",
   "sectionName": "Sabatini's Bottleshop & Bar Draft Selection",
-  "rawHtmlHash": "6842d5281bf3f8cea69f431e9cd4375e3857302737e8af928a7a5a10b2dc8153",
+  "rawHtmlHash": "f1425ff062b15b3bc8edee58117a117461c4d92f079e63e4b7af9197e81781d8",
   "items": [
     {
       "name": "Lions, Dinos & Bears. Oh My!",
@@ -84,12 +84,12 @@
       ]
     },
     {
-      "name": "Full Moon Bleak",
-      "style": "IPA - Imperial",
-      "abv": "8.2% ABV",
+      "name": "Surf Fishing",
+      "style": "IPA - New England",
+      "abv": "7.2% ABV",
       "ibu": "",
-      "brewery": "Ever Grain Brewing Co.",
-      "location": "Camp Hill, PA",
+      "brewery": "New Trail Brewing Co.",
+      "location": "Williamsport, PA",
       "serving_options": []
     },
     {
@@ -401,7 +401,7 @@
     "Straffe Hendrik Xmas Blend (2026) | Winter Ale | 11% ABV | Brouwerij De Halve Maan | Brugge, Vlaams Gewest",
     "Doc's Draft Hard Pear Cider | Cider - Perry | 5.5% ABV | Warwick Valley Winery & Distillery | Warwick, NY",
     "Chouffe Cherry | Fruit Beer | 8% ABV | 10 IBU | Brasserie d'Achouffe | Houffalize, Région Wallonne",
-    "Full Moon Bleak | IPA - Imperial | 8.2% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
+    "Surf Fishing | IPA - New England | 7.2% ABV | New Trail Brewing Co. | Williamsport, PA",
     "Doggie Claws (2018) | Barleywine - American | 11.5% ABV | Hair of the Dog Brewing Company | Portland, OR",
     "PB&J Mixtape | Sour - Fruited | 6.5% ABV | Xül Beer Company | Knoxville, TN",
     "Missile Toad | IPA - Triple New England | 10.5% ABV | Ever Grain Brewing Co. | Camp Hill, PA",
@@ -427,6 +427,6 @@
     "Delirium Tremens | Belgian Strong Golden Ale | 8.5% ABV | 24 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest",
     "Delirium Red | Fruit Beer | 8% ABV | 10 IBU | Delirium - Huyghe Brewery | Melle, Vlaams Gewest"
   ],
-  "hash": "db758e444e6f425706f56fdb010269b813c4b6df799bbfb5b6e559c72c1f5b64",
-  "dataHash": "0d8884cea6452e847a7845a8aefd96b0279e2c661e7f97d1d4298ce9c7330ca4"
+  "hash": "32d610d557532d56610cbfdceb6b27439af4386b484320b8f0adbc7a0047f6e9",
+  "dataHash": "71ea01f958e9f4db909711101942e484e189b22d319ff3a07688d79d1c2b00b5"
 }
